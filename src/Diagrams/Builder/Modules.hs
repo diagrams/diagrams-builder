@@ -151,7 +151,3 @@ combineModules m1 m2 = error $ "Diagrams.Builder.Modules: weird modules " ++ sho
 -- | Convert a @ModuleName@ to a @String@.
 getModuleName :: ModuleName -> String
 getModuleName (ModuleName n) = n
-getModuleName m = error $ "Diagrams.Builder.Modules.getModuleName: got a ModuleName that isn't! " ++ show m
-  -- GHC warns about incomplete matches because ModuleName is now a
-  -- pattern synonym, and the haskell-src-exts-simple package doesn't
-  -- use COMPLETE pragmas
