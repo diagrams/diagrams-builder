@@ -1,6 +1,5 @@
 {-# LANGUAGE DeriveDataTypeable #-}
 {-# LANGUAGE RecordWildCards    #-}
-{-# LANGUAGE CPP                #-}
 
 module Main where
 
@@ -48,11 +47,7 @@ compileExample (Build{..}) = do
    mkFile base = dir FP.</> base FP.<.> "eps"
 
 writeBuilder :: FilePath -> B.Builder -> IO ()
-#if MIN_VERSION_bytestring(0,11,2)
 writeBuilder fp b = B.writeFile fp b
-#else
-writeBuilder fp b = IO.withBinaryFile fp IO.WriteMode (`B.hPutBuilder` b)
-#endif
 {-# INLINE writeBuilder #-}
 
 build :: Build
