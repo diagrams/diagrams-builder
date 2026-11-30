@@ -115,8 +115,7 @@ executable diagrams-builder-cairo
                        diagrams-builder,
                        diagrams-lib >= 1.4 && < 1.7,
                        diagrams-cairo >= 1.4 && < 1.6,
-                       cmdargs >= 0.6 && < 0.11,
-                       lens >= 4.0 && < 5.4
+                       cmdargs >= 0.6 && < 0.11
 
 executable diagrams-builder-svg
   main-is:             diagrams-builder-svg.hs
@@ -155,8 +154,7 @@ executable diagrams-builder-ps
                        diagrams-builder,
                        diagrams-lib >= 1.4 && < 1.7,
                        diagrams-postscript >= 1.4 && < 1.6,
-                       cmdargs >= 0.6 && < 0.11,
-                       lens >= 3.8 && < 5.4
+                       cmdargs >= 0.6 && < 0.11
 
 executable diagrams-builder-rasterific
   main-is:             diagrams-builder-rasterific.hs
@@ -176,7 +174,6 @@ executable diagrams-builder-rasterific
                        diagrams-lib >= 1.4 && < 1.7,
                        diagrams-rasterific >= 1.4 && < 1.6,
                        cmdargs >= 0.6 && < 0.11,
-                       lens >= 3.8 && < 5.4,
                        JuicyPixels >= 3.1.5 && < 3.4
 
 executable diagrams-builder-pgf
@@ -197,5 +194,4 @@ executable diagrams-builder-pgf
                        diagrams-lib >= 1.4 && < 1.7,
                        diagrams-pgf >= 1.4 && < 1.6,
                        cmdargs >= 0.6 && < 0.11,
-                       lens >= 3.8 && < 5.4,
                        texrunner
