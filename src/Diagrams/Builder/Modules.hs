@@ -27,6 +27,7 @@ import           Control.Lens                 ((^.))
 import           Data.Function                (on)
 import           Data.List                    (foldl', groupBy, isPrefixOf, nub,
                                                sortBy)
+import qualified Data.List.NonEmpty           as NE
 import           Data.Maybe                   (isJust)
 import           Data.Ord                     (comparing)
 
@@ -130,8 +131,8 @@ combineModules (Module h ps1 i1 d1)
     Module h combinedPragmas combinedImports (d1 ++ d2)
   where
     combinedPragmas = combinedLangPragmas ++ otherPragmas ps1 ++ otherPragmas ps2
-    combinedImports = map head
-                    . groupBy ((==) `on` importModule)
+    combinedImports = map NE.head
+                    . NE.groupBy ((==) `on` importModule)
                     . sortBy (comparing importModule)
                     $ i1 ++ i2
 
