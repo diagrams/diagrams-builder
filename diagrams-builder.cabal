@@ -194,5 +194,6 @@ executable diagrams-builder-pgf
                        diagrams-builder,
                        diagrams-lib >= 1.4 && < 1.7,
                        diagrams-pgf >= 1.4 && < 1.6,
+                       bytestring >= 0.11.2 && < 0.13,
                        cmdargs >= 0.6 && < 0.11,
                        texrunner
