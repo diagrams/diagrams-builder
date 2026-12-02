@@ -1,3 +1,12 @@
+## [v0.8.1](https://github.com/diagrams/diagrams-builder/tree/v0.8.1) (2026-12-02)
+
+- Fix `diagrams-builder-rasterific` to use `Double` instead of `Float`
+- Allow `diagrams-lib-1.6` and `base-4.22`
+- Test with GHC 9.14, and drop support for GHC < 9.2
+- Remove unneeded deps (`mtl`, `haskell-src-exts`, `lens`,
+  `bytestring`)
+- Fix warnings (remove use of `head`, fix redundant pattern-match)
+
 ## [v0.8.0.6](https://github.com/diagrams/diagrams-builder/tree/v0.8.0.6) (2023-07-10)
 
 - Bump upper bounds: allow
